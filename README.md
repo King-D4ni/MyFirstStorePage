@@ -1,2 +1,2 @@
 # MyFirstStorePage
-Meu primeiro projeto HTM e CSS de uma página inicial para uma loja
+Meu primeiro projeto HTML e CSS de uma página inicial para uma loja
